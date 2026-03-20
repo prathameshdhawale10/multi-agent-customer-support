@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+python-dotenv
+websockets
+langchain-core
+langchain-anthropic
+langchain-ollama
+langchain-text-splitters
+langgraph
+faiss-cpu
+sentence-transformers
+watchdog
+httpx
